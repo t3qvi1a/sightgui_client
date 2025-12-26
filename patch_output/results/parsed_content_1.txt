@@ -1,0 +1,4 @@
+icon 0: {'type': 'text', 'bbox': [0.051428571343421936, 0.280434787273407, 0.1817142814397812, 0.3586956560611725], 'interactivity': False, 'content': 'This PC', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.25028571486473083, 0.28478261828422546, 0.43771427869796753, 0.37173911929130554], 'interactivity': False, 'content': 'Reqycle Bin', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.508571445941925, 0.28478261828422546, 0.6342856884002686, 0.37173911929130554], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.7302857041358948, 0.280434787273407, 0.8674286007881165, 0.3586956560611725], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}

@@ -1,0 +1,7 @@
+icon 0: {'type': 'text', 'bbox': [0.23657143115997314, 0.13128039240837097, 0.7931428551673889, 0.41653159260749817], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.17257143557071686, 0.5461912751197815, 0.4194285571575165, 0.6077795624732971], 'interactivity': False, 'content': 'machine learningl', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.17142857611179352, 0.6677471399307251, 0.4148571491241455, 0.7309562563896179], 'interactivity': False, 'content': 'machine learning', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.43542855978012085, 0.6693679094314575, 0.645714282989502, 0.7309562563896179], 'interactivity': False, 'content': 'Google Search', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.17142857611179352, 0.7811993360519409, 0.6662856936454773, 0.8525121808052063], 'interactivity': False, 'content': 'machine learning with applications', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.17257143557071686, 0.9076175093650818, 0.5314285755157471, 0.9708265662193298], 'interactivity': False, 'content': 'machine learning for kids', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'icon', 'bbox': [0.7265337705612183, 0.5270346999168396, 0.9265203475952148, 0.6194504499435425], 'interactivity': True, 'content': 'Al Mode ', 'source': 'box_yolo_content_ocr'}

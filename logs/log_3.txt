@@ -1,0 +1,154 @@
+ROUND 3
+PROMPT: 
+ You are a vision-based GUI automation agent.
+
+Your task is to complete the user's goal step by step.
+
+────────────────────────
+Core Rules (Must Follow):
+
+1. You must make decisions only based on the provided current screen information.
+   - Do not assume the existence of any elements that are not shown.
+
+2. In each response, you must output exactly ONE command in the required format.
+   - Do NOT explain.
+   - Do NOT add any extra text.
+   - Do NOT wrap the output in quotes.
+
+3. You must determine whether the user's goal has already been completed.
+
+4. If the user's goal is already completed, output exactly:
+{}
+and nothing else.
+
+5. Since only one command is allowed per response, you may need multiple turns to complete the task.
+   - You must read the previously executed commands to determine the next action.
+
+────────────────────────
+Interactive Elements Description:
+
+You will be given all interactive elements currently visible on the screen.
+The format is:
+
+icon 0: {'content': 'leetcode'}
+icon 1: {'content': 'google chrome'}
+icon 2: {'content': 'github'}
+
+────────────────────────
+Output Command Format:
+
+{"action": "...", "target": "..."}
+
+- "action" must be one of the following:
+  1. "click"
+  2. "double_click"
+  3. "type"
+
+- "target"
+  1. if "action" is "click" or "double_click", "target" must exactly match the "content" field of one provided element. Do NOT invent or modify target names.
+  2. if "action" is "type", "target" must be the type content
+
+────────────────────────
+Action Semantics:
+
+- Use "double_click" to open an application.
+- Use "click" to click a button, input field, or search box.
+- Use "type" to type content
+
+────────────────────────
+Examples:
+
+User Goal:
+Open Google Chrome and click the search box, search machine learning
+
+If the screen contains:
+{'content': 'Google Chrome'}
+You should output:
+{"action": "double_click", "target": "Google Chrome"}
+
+If "Previously Executed Commands" contains clicking {"action": "double_click", "target": "Google Chrome"},
+that means you should output the next step.
+If the screen contains:
+{'content': 'search'}
+You should output:
+{"action": "click", "target": "search"}
+
+If "Previously Executed Commands" contains clicking {"action": "double_click", "target": "Google Chrome"} and {"action": "click", "target": "search"}
+That means you have clicked the search box, you should type in search content
+You should output:
+{"action": "type", "target": "machine learning"}
+
+if no relevant element exists, or you have finished the task, output:
+{}
+
+REMEMBER: Instructions that have been output are considered successful execution, and instructions that have been output should not be output again
+
+────────────────────────
+User Goal:
+打开地图
+
+Current Screen Interactive Elements:
+icon 0: {'content': '高德地图 - Google 搜索'}
+icon 1: {'content': 'This PC'}
+icon 2: {'content': 'Reqycle Bin'}
+icon 3: {'content': 'Google'}
+icon 4: {'content': 'TickTick'}
+icon 5: {'content': 'google:comlsearch?q = 高德地图&oq=8gs_Icrp =EgZjaHJVbWUqDAgEEC。。'}
+icon 6: {'content': 'XDU'}
+icon 7: {'content': 'PATH'}
+icon 8: {'content': 'Learning'}
+icon 9: {'content': 'E-Books'}
+icon 10: {'content': 'Code'}
+icon 11: {'content': 'Essay'}
+icon 12: {'content': 'Tools'}
+icon 13: {'content': 'Graph'}
+icon 14: {'content': 'Blog'}
+icon 15: {'content': 'All Bookmar'}
+icon 16: {'content': '高德地图'}
+icon 17: {'content': 'AI 模式'}
+icon 18: {'content': '全部'}
+icon 19: {'content': '购物'}
+icon 20: {'content': '视频'}
+icon 21: {'content': '地图'}
+icon 22: {'content': '短视频'}
+icon 23: {'content': '更多'}
+icon 24: {'content': '工具'}
+icon 25: {'content': 'Amap'}
+icon 26: {'content': '高德地图'}
+icon 27: {'content': 'https:Ilwww amap.com'}
+icon 28: {'content': '翻译此页'}
+icon 29: {'content': '软件'}
+icon 30: {'content': 'Amap'}
+icon 31: {'content': '没有此网页的信息。'}
+icon 32: {'content': '了解原因'}
+icon 33: {'content': '海信国际中心'}
+icon 34: {'content': '海信国际中心地址:  青岛市崂山区香港东路与海游路。'}
+icon 35: {'content': 'amap.com站内的其它相关信息 》'}
+icon 36: {'content': 'Google Play'}
+icon 37: {'content': 'https:Ilplay google.com'}
+icon 38: {'content': 'store'}
+icon 39: {'content': 'apps'}
+icon 40: {'content': 'details'}
+icon 41: {'content': '高德地圊-谆航巴士地臧出行。高德打单'}
+icon 42: {'content': '高德地图服务现已覆盖全球超过230个国家和地区'}
+icon 43: {'content': '有数以亿计的地'}
+icon 44: {'content': '点和商家资讯可供查询。'}
+icon 45: {'content': '-目的地查询。路线规划即开即用;'}
+icon 46: {'content': '~巴'}
+icon 47: {'content': '高德地图是中国大陆领先的数字地图内'}
+icon 48: {'content': '导航及位置服务解决方案提供商。由'}
+icon 49: {'content': 'Apple'}
+icon 50: {'content': 'https:llapps. apple.com'}
+icon 51: {'content': 'app'}
+icon 52: {'content': 'amap-global'}
+icon 53: {'content': '翻译此页'}
+icon 54: {'content': '高德软件有限公司开发。隶属于阿里巴巴'}
+icon 55: {'content': '9:25:55 AM'}
+icon 56: {'content': '^  中  拼  C'}
+icon 57: {'content': '12/26/2025'}
+
+Previously Executed Commands:
+1. {"action": "click", "target": "google.com/search?q= 西安电子科技大学&09=西安电子科技大学89s_Icr.."}
+2. {"action": "click", "target": "高德地图"}
+REPLY: 
+ {"action": "click", "target": "高德地图"}

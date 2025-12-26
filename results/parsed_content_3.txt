@@ -1,0 +1,72 @@
+<<<<<<< HEAD
+icon 0: {'type': 'text', 'bbox': [0.4320312440395355, 0.05138888955116272, 0.520312488079071, 0.07361111044883728], 'interactivity': False, 'content': '高德地图 - Google 搜索', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.010937499813735485, 0.06805555522441864, 0.04062499850988388, 0.08611111342906952], 'interactivity': False, 'content': 'This PC', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.05624999850988388, 0.06805555522441864, 0.09921874850988388, 0.08749999850988388], 'interactivity': False, 'content': 'Reqycle Bin', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.11562500149011612, 0.06805555522441864, 0.14453125, 0.08749999850988388], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.16562500596046448, 0.06805555522441864, 0.19765624403953552, 0.08472222089767456], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.5140625238418579, 0.10000000149011612, 0.8238281011581421, 0.12986111640930176], 'interactivity': False, 'content': 'google:comlsearch?q = 高德地图&oq=8gs_Icrp =EgZjaHJVbWUqDAgEEC。。', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'text', 'bbox': [0.4398437440395355, 0.15000000596046448, 0.4585937559604645, 0.1666666716337204], 'interactivity': False, 'content': 'XDU', 'source': 'box_ocr_content_ocr'}
+icon 7: {'type': 'text', 'bbox': [0.4859375059604645, 0.15000000596046448, 0.5062500238418579, 0.1666666716337204], 'interactivity': False, 'content': 'PATH', 'source': 'box_ocr_content_ocr'}
+icon 8: {'type': 'text', 'bbox': [0.5328124761581421, 0.15000000596046448, 0.56640625, 0.16944444179534912], 'interactivity': False, 'content': 'Learning', 'source': 'box_ocr_content_ocr'}
+icon 9: {'type': 'text', 'bbox': [0.59375, 0.15000000596046448, 0.625, 0.1666666716337204], 'interactivity': False, 'content': 'E-Books', 'source': 'box_ocr_content_ocr'}
+icon 10: {'type': 'text', 'bbox': [0.651562511920929, 0.14861111342906952, 0.672656238079071, 0.1666666716337204], 'interactivity': False, 'content': 'Code', 'source': 'box_ocr_content_ocr'}
+icon 11: {'type': 'text', 'bbox': [0.698437511920929, 0.14861111342906952, 0.721484363079071, 0.16944444179534912], 'interactivity': False, 'content': 'Essay', 'source': 'box_ocr_content_ocr'}
+icon 12: {'type': 'text', 'bbox': [0.7476562261581421, 0.15000000596046448, 0.76953125, 0.1666666716337204], 'interactivity': False, 'content': 'Tools', 'source': 'box_ocr_content_ocr'}
+icon 13: {'type': 'text', 'bbox': [0.7953125238418579, 0.15000000596046448, 0.8203125, 0.16805554926395416], 'interactivity': False, 'content': 'Graph', 'source': 'box_ocr_content_ocr'}
+icon 14: {'type': 'text', 'bbox': [0.84765625, 0.15000000596046448, 0.8656250238418579, 0.16944444179534912], 'interactivity': False, 'content': 'Blog', 'source': 'box_ocr_content_ocr'}
+icon 15: {'type': 'text', 'bbox': [0.9554687738418579, 0.15000000596046448, 1.0, 0.1666666716337204], 'interactivity': False, 'content': 'All Bookmar', 'source': 'box_ocr_content_ocr'}
+icon 16: {'type': 'text', 'bbox': [0.43476563692092896, 0.2326388955116272, 0.4800781309604645, 0.25902777910232544], 'interactivity': False, 'content': '高德地图', 'source': 'box_ocr_content_ocr'}
+icon 17: {'type': 'text', 'bbox': [0.40234375, 0.3152777850627899, 0.4359374940395355, 0.3375000059604645], 'interactivity': False, 'content': 'AI 模式', 'source': 'box_ocr_content_ocr'}
+icon 18: {'type': 'text', 'bbox': [0.44921875, 0.3152777850627899, 0.47265625, 0.3375000059604645], 'interactivity': False, 'content': '全部', 'source': 'box_ocr_content_ocr'}
+icon 19: {'type': 'text', 'bbox': [0.51953125, 0.3152777850627899, 0.54296875, 0.3375000059604645], 'interactivity': False, 'content': '购物', 'source': 'box_ocr_content_ocr'}
+icon 20: {'type': 'text', 'bbox': [0.555468738079071, 0.3152777850627899, 0.5796874761581421, 0.3375000059604645], 'interactivity': False, 'content': '视频', 'source': 'box_ocr_content_ocr'}
+icon 21: {'type': 'text', 'bbox': [0.590624988079071, 0.3152777850627899, 0.612500011920929, 0.3375000059604645], 'interactivity': False, 'content': '地图', 'source': 'box_ocr_content_ocr'}
+icon 22: {'type': 'text', 'bbox': [0.6265624761581421, 0.3152777850627899, 0.6585937738418579, 0.3375000059604645], 'interactivity': False, 'content': '短视频', 'source': 'box_ocr_content_ocr'}
+icon 23: {'type': 'text', 'bbox': [0.671875, 0.3152777850627899, 0.6953125, 0.3375000059604645], 'interactivity': False, 'content': '更多', 'source': 'box_ocr_content_ocr'}
+icon 24: {'type': 'text', 'bbox': [0.719531238079071, 0.3166666626930237, 0.7437499761581421, 0.3375000059604645], 'interactivity': False, 'content': '工具', 'source': 'box_ocr_content_ocr'}
+icon 25: {'type': 'text', 'bbox': [0.4292968809604645, 0.39097222685813904, 0.45625001192092896, 0.41111111640930176], 'interactivity': False, 'content': 'Amap', 'source': 'box_ocr_content_ocr'}
+icon 26: {'type': 'text', 'bbox': [0.7464843988418579, 0.38055557012557983, 0.8246093988418579, 0.4236111044883728], 'interactivity': False, 'content': '高德地图', 'source': 'box_ocr_content_ocr'}
+icon 27: {'type': 'text', 'bbox': [0.427734375, 0.4131944477558136, 0.5132812261581421, 0.43541666865348816], 'interactivity': False, 'content': 'https:Ilwww amap.com', 'source': 'box_ocr_content_ocr'}
+icon 28: {'type': 'text', 'bbox': [0.521484375, 0.4131944477558136, 0.557421863079071, 0.43263888359069824], 'interactivity': False, 'content': '翻译此页', 'source': 'box_ocr_content_ocr'}
+icon 29: {'type': 'text', 'bbox': [0.7457031011581421, 0.42847222089767456, 0.7691406011581421, 0.45347222685813904], 'interactivity': False, 'content': '软件', 'source': 'box_ocr_content_ocr'}
+icon 30: {'type': 'text', 'bbox': [0.40156251192092896, 0.4479166567325592, 0.4417968690395355, 0.48124998807907104], 'interactivity': False, 'content': 'Amap', 'source': 'box_ocr_content_ocr'}
+icon 31: {'type': 'text', 'bbox': [0.40117186307907104, 0.4826388955116272, 0.48554688692092896, 0.5076388716697693], 'interactivity': False, 'content': '没有此网页的信息。', 'source': 'box_ocr_content_ocr'}
+icon 32: {'type': 'text', 'bbox': [0.40234375, 0.5083333253860474, 0.4375, 0.5277777910232544], 'interactivity': False, 'content': '了解原因', 'source': 'box_ocr_content_ocr'}
+icon 33: {'type': 'text', 'bbox': [0.4144531190395355, 0.5645833611488342, 0.4917968809604645, 0.59375], 'interactivity': False, 'content': '海信国际中心', 'source': 'box_ocr_content_ocr'}
+icon 34: {'type': 'text', 'bbox': [0.4144531190395355, 0.5951389074325562, 0.645703136920929, 0.6201388835906982], 'interactivity': False, 'content': '海信国际中心地址:  青岛市崂山区香港东路与海游路。', 'source': 'box_ocr_content_ocr'}
+icon 35: {'type': 'text', 'bbox': [0.41328126192092896, 0.6479166746139526, 0.5562499761581421, 0.6743055582046509], 'interactivity': False, 'content': 'amap.com站内的其它相关信息 》', 'source': 'box_ocr_content_ocr'}
+icon 36: {'type': 'text', 'bbox': [0.4281249940395355, 0.7124999761581421, 0.484375, 0.7388888597488403], 'interactivity': False, 'content': 'Google Play', 'source': 'box_ocr_content_ocr'}
+icon 37: {'type': 'text', 'bbox': [0.4281249940395355, 0.7388888597488403, 0.514843761920929, 0.7569444179534912], 'interactivity': False, 'content': 'https:Ilplay google.com', 'source': 'box_ocr_content_ocr'}
+icon 38: {'type': 'text', 'bbox': [0.51953125, 0.7388888597488403, 0.5406249761581421, 0.7555555701255798], 'interactivity': False, 'content': 'store', 'source': 'box_ocr_content_ocr'}
+icon 39: {'type': 'text', 'bbox': [0.5453125238418579, 0.7402777671813965, 0.565625011920929, 0.7569444179534912], 'interactivity': False, 'content': 'apps', 'source': 'box_ocr_content_ocr'}
+icon 40: {'type': 'text', 'bbox': [0.5703125, 0.7388888597488403, 0.596875011920929, 0.7555555701255798], 'interactivity': False, 'content': 'details', 'source': 'box_ocr_content_ocr'}
+icon 41: {'type': 'text', 'bbox': [0.40156251192092896, 0.769444465637207, 0.641406238079071, 0.8027777671813965], 'interactivity': False, 'content': '高德地圊-谆航巴士地臧出行。高德打单', 'source': 'box_ocr_content_ocr'}
+icon 42: {'type': 'text', 'bbox': [0.40156251192092896, 0.8055555820465088, 0.61328125, 0.8305555582046509], 'interactivity': False, 'content': '高德地图服务现已覆盖全球超过230个国家和地区', 'source': 'box_ocr_content_ocr'}
+icon 43: {'type': 'text', 'bbox': [0.618359386920929, 0.8062499761581421, 0.689453125, 0.831250011920929], 'interactivity': False, 'content': '有数以亿计的地', 'source': 'box_ocr_content_ocr'}
+icon 44: {'type': 'text', 'bbox': [0.4019531309604645, 0.8326388597488403, 0.505078136920929, 0.8576388955116272], 'interactivity': False, 'content': '点和商家资讯可供查询。', 'source': 'box_ocr_content_ocr'}
+icon 45: {'type': 'text', 'bbox': [0.518750011920929, 0.8305555582046509, 0.665234386920929, 0.8590278029441833], 'interactivity': False, 'content': '-目的地查询。路线规划即开即用;', 'source': 'box_ocr_content_ocr'}
+icon 46: {'type': 'text', 'bbox': [0.6695312261581421, 0.8347222208976746, 0.6851562261581421, 0.8541666865348816], 'interactivity': False, 'content': '~巴', 'source': 'box_ocr_content_ocr'}
+icon 47: {'type': 'text', 'bbox': [0.7464843988418579, 0.8576388955116272, 0.912109375, 0.8826388716697693], 'interactivity': False, 'content': '高德地图是中国大陆领先的数字地图内', 'source': 'box_ocr_content_ocr'}
+icon 48: {'type': 'text', 'bbox': [0.7652343511581421, 0.8840277791023254, 0.920703113079071, 0.9090277552604675], 'interactivity': False, 'content': '导航及位置服务解决方案提供商。由', 'source': 'box_ocr_content_ocr'}
+icon 49: {'type': 'text', 'bbox': [0.42890626192092896, 0.8986111283302307, 0.45625001192092896, 0.9208333492279053], 'interactivity': False, 'content': 'Apple', 'source': 'box_ocr_content_ocr'}
+icon 50: {'type': 'text', 'bbox': [0.4281249940395355, 0.9208333492279053, 0.5132812261581421, 0.9423611164093018], 'interactivity': False, 'content': 'https:llapps. apple.com', 'source': 'box_ocr_content_ocr'}
+icon 51: {'type': 'text', 'bbox': [0.518750011920929, 0.9236111044883728, 0.534375011920929, 0.9402777552604675], 'interactivity': False, 'content': 'app', 'source': 'box_ocr_content_ocr'}
+icon 52: {'type': 'text', 'bbox': [0.5390625, 0.9222221970558167, 0.586718738079071, 0.9402777552604675], 'interactivity': False, 'content': 'amap-global', 'source': 'box_ocr_content_ocr'}
+icon 53: {'type': 'text', 'bbox': [0.594921886920929, 0.9201388955116272, 0.630078136920929, 0.9409722089767456], 'interactivity': False, 'content': '翻译此页', 'source': 'box_ocr_content_ocr'}
+icon 54: {'type': 'text', 'bbox': [0.7464843988418579, 0.9118055701255798, 0.9214843511581421, 0.9368055462837219], 'interactivity': False, 'content': '高德软件有限公司开发。隶属于阿里巴巴', 'source': 'box_ocr_content_ocr'}
+icon 55: {'type': 'text', 'bbox': [0.944531261920929, 0.9527778029441833, 0.98828125, 0.9694444537162781], 'interactivity': False, 'content': '9:25:55 AM', 'source': 'box_ocr_content_ocr'}
+icon 56: {'type': 'text', 'bbox': [0.829296886920929, 0.9576388597488403, 0.915234386920929, 0.9854166507720947], 'interactivity': False, 'content': '^  中  拼  C', 'source': 'box_ocr_content_ocr'}
+icon 57: {'type': 'text', 'bbox': [0.9437500238418579, 0.9708333611488342, 0.98828125, 0.9888888597488403], 'interactivity': False, 'content': '12/26/2025', 'source': 'box_ocr_content_ocr'}
+=======
+icon 0: {'type': 'text', 'bbox': [0.01171875, 0.07500000298023224, 0.02890625037252903, 0.09166666865348816], 'interactivity': False, 'content': 'This', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.05624999850988388, 0.07500000298023224, 0.10000000149011612, 0.09444444626569748], 'interactivity': False, 'content': 'Recycle Bin', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.11562500149011612, 0.07500000298023224, 0.14453125, 0.09444444626569748], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.16562500596046448, 0.07361111044883728, 0.19765624403953552, 0.09166666865348816], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.8414062261581421, 0.07500000298023224, 0.8726562261581421, 0.09166666865348816], 'interactivity': False, 'content': 'Lessons', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.893750011920929, 0.07361111044883728, 0.925000011920929, 0.09305555373430252], 'interactivity': False, 'content': 'Projects', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'text', 'bbox': [0.9507812261581421, 0.07500000298023224, 0.971875011920929, 0.09166666865348816], 'interactivity': False, 'content': 'Work', 'source': 'box_ocr_content_ocr'}
+icon 7: {'type': 'text', 'bbox': [0.11406250298023224, 0.09444444626569748, 0.14531250298023224, 0.11249999701976776], 'interactivity': False, 'content': 'Chrome', 'source': 'box_ocr_content_ocr'}
+icon 8: {'type': 'text', 'bbox': [0.9453125, 0.9527778029441833, 0.98828125, 0.9694444537162781], 'interactivity': False, 'content': '2:38:44 PM', 'source': 'box_ocr_content_ocr'}
+icon 9: {'type': 'text', 'bbox': [0.8726562261581421, 0.9638888835906982, 0.890625, 0.980555534362793], 'interactivity': False, 'content': 'ENG', 'source': 'box_ocr_content_ocr'}
+icon 10: {'type': 'text', 'bbox': [0.943359375, 0.9701389074325562, 0.9878906011581421, 0.988194465637207], 'interactivity': False, 'content': '12/17/2025', 'source': 'box_ocr_content_ocr'}
+>>>>>>> 15b5656a971f1a9b5cae4adfb648092a5b0da8c5

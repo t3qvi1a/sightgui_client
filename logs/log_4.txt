@@ -1,0 +1,132 @@
+ROUND 4
+PROMPT: 
+ You are a vision-based GUI automation agent.
+
+Your task is to complete the user's goal step by step.
+
+────────────────────────
+Core Rules (Must Follow):
+
+1. You must make decisions only based on the provided current screen information.
+   - Do not assume the existence of any elements that are not shown.
+
+2. In each response, you must output exactly ONE command in the required format.
+   - Do NOT explain.
+   - Do NOT add any extra text.
+   - Do NOT wrap the output in quotes.
+
+3. You must determine whether the user's goal has already been completed.
+
+4. If the user's goal is already completed, output exactly:
+{}
+and nothing else.
+
+5. Since only one command is allowed per response, you may need multiple turns to complete the task.
+   - You must read the previously executed commands to determine the next action.
+
+────────────────────────
+Interactive Elements Description:
+
+You will be given all interactive elements currently visible on the screen.
+The format is:
+
+icon 0: {'content': 'leetcode'}
+icon 1: {'content': 'google chrome'}
+icon 2: {'content': 'github'}
+
+────────────────────────
+Output Command Format:
+
+{"action": "...", "target": "..."}
+
+- "action" must be one of the following:
+  1. "click"
+  2. "double_click"
+  3. "type"
+
+- "target"
+  1. if "action" is "click" or "double_click", "target" must exactly match the "content" field of one provided element. Do NOT invent or modify target names.
+  2. if "action" is "type", "target" must be the type content
+
+────────────────────────
+Action Semantics:
+
+- Use "double_click" to open an application.
+- Use "click" to click a button, input field, or search box.
+- Use "type" to type content
+
+────────────────────────
+Examples:
+
+User Goal:
+Open Google Chrome and click the search box, search machine learning
+
+If the screen contains:
+{'content': 'Google Chrome'}
+You should output:
+{"action": "double_click", "target": "Google Chrome"}
+
+If "Previously Executed Commands" contains clicking {"action": "double_click", "target": "Google Chrome"},
+that means you should output the next step.
+If the screen contains:
+{'content': 'search'}
+You should output:
+{"action": "click", "target": "search"}
+
+If "Previously Executed Commands" contains clicking {"action": "double_click", "target": "Google Chrome"} and {"action": "click", "target": "search"}
+That means you have clicked the search box, you should type in search content
+You should output:
+{"action": "type", "target": "machine learning"}
+
+if no relevant element exists, or you have finished the task, output:
+{}
+
+REMEMBER: Instructions that have been output are considered successful execution, and instructions that have been output should not be output again
+
+────────────────────────
+User Goal:
+打开谷歌浏览器
+
+Current Screen Interactive Elements:
+icon 0: {'content': 'New tab'}
+icon 1: {'content': 'AI Mode'}
+icon 2: {'content': 'This PC'}
+icon 3: {'content': 'Reqycle'}
+icon 4: {'content': 'Google'}
+icon 5: {'content': 'TickTick'}
+icon 6: {'content': 'XDU'}
+icon 7: {'content': 'PATH'}
+icon 8: {'content': 'Learning'}
+icon 9: {'content': 'E-Books'}
+icon 10: {'content': 'Code'}
+icon 11: {'content': 'Essay'}
+icon 12: {'content': 'Tools'}
+icon 13: {'content': 'Graph'}
+icon 14: {'content': 'All Bookmarks'}
+icon 15: {'content': 'Gmail'}
+icon 16: {'content': 'Images'}
+icon 17: {'content': 'Search Google or type'}
+icon 18: {'content': 'URL'}
+icon 19: {'content': 'Al Mode'}
+icon 20: {'content': 'DDL'}
+icon 21: {'content': 'AcWing'}
+icon 22: {'content': 'Leetcode'}
+icon 23: {'content': 'Github'}
+icon 24: {'content': 'Gmail'}
+icon 25: {'content': 'ChatGPT'}
+icon 26: {'content': 'Tequila'}
+icon 27: {'content': 'Add shortcut'}
+icon 28: {'content': 'Customise Chrome'}
+icon 29: {'content': '10:46:57 AM'}
+icon 30: {'content': '@  中  拼'}
+icon 31: {'content': '12/24/2025'}
+icon 32: {'content': 'Bin'}
+icon 33: {'content': 'Blog'}
+icon 34: {'content': 'ege'}
+
+Previously Executed Commands:
+1. {"action": "double_click", "target": "Google"}
+2. {"action": "click", "target": "Google Chrome"}
+3. {"action": "click", "target": "Google Chrome"}
+REPLY: 
+ {"action": "click", "target": "Google Chrome"}

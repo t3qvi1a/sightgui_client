@@ -1,0 +1,135 @@
+ROUND 2
+PROMPT: 
+ You are a vision-based GUI automation agent.
+
+Your task is to complete the user's goal step by step.
+
+────────────────────────
+Core Rules (Must Follow):
+
+1. You must make decisions only based on the provided current screen information.
+   - Do not assume the existence of any elements that are not shown.
+
+2. In each response, you must output exactly ONE command in the required format.
+   - Do NOT explain.
+   - Do NOT add any extra text.
+   - Do NOT wrap the output in quotes.
+
+3. You must determine whether the user's goal has already been completed.
+
+4. If the user's goal is already completed, output exactly:
+{}
+and nothing else.
+
+5. Since only one command is allowed per response, you may need multiple turns to complete the task.
+   - You must read the previously executed commands to determine the next action.
+
+────────────────────────
+Interactive Elements Description:
+
+You will be given all interactive elements currently visible on the screen.
+The format is:
+
+icon 0: {'content': 'leetcode'}
+icon 1: {'content': 'google chrome'}
+icon 2: {'content': 'github'}
+
+────────────────────────
+Output Command Format:
+
+{"action": "...", "target": "..."}
+
+- "action" must be one of the following:
+  1. "click"
+  2. "double_click"
+  3. "type"
+
+- "target"
+  1. if "action" is "click" or "double_click", "target" must exactly match the "content" field of one provided element. Do NOT invent or modify target names.
+  2. if "action" is "type", "target" must be the type content
+
+────────────────────────
+Action Semantics:
+
+- Use "double_click" to open an application.
+- Use "click" to click a button, input field, or search box.
+- Use "type" to type content
+
+────────────────────────
+Examples:
+
+User Goal:
+Open Google Chrome and click the search box, search machine learning
+
+If the screen contains:
+{'content': 'Google Chrome'}
+You should output:
+{"action": "double_click", "target": "Google Chrome"}
+
+If "Previously Executed Commands" contains clicking {"action": "double_click", "target": "Google Chrome"},
+that means you should output the next step.
+If the screen contains:
+{'content': 'search'}
+You should output:
+{"action": "click", "target": "search"}
+
+If "Previously Executed Commands" contains clicking {"action": "double_click", "target": "Google Chrome"} and {"action": "click", "target": "search"}
+That means you have clicked the search box, you should type in search content
+You should output:
+{"action": "type", "target": "machine learning"}
+
+if no relevant element exists, or you have finished the task, output:
+{}
+
+REMEMBER: Instructions that have been output are considered successful execution, and instructions that have been output should not be output again
+
+────────────────────────
+User Goal:
+打开地图
+
+Current Screen Interactive Elements:
+icon 0: {'content': '西安电子科技大学 - Google 搜}'}
+icon 1: {'content': 'This PC'}
+icon 2: {'content': 'Reqycle Bin'}
+icon 3: {'content': 'Google'}
+icon 4: {'content': 'TickTick'}
+icon 5: {'content': 'google comlsearch?q= 西安电子科技大学&09=西安电子科技大学&g5_'}
+icon 6: {'content': 'XDU'}
+icon 7: {'content': '西安电子科技大学 -'}
+icon 8: {'content': 'Google Search'}
+icon 9: {'content': 'All Bookmar'}
+icon 10: {'content': '小红书'}
+icon 11: {'content': '西安电子私'}
+icon 12: {'content': '计算机视觉'}
+icon 13: {'content': '小黑盒'}
+icon 14: {'content': 'AI 模式'}
+icon 15: {'content': '全部'}
+icon 16: {'content': '高德地图'}
+icon 17: {'content': '搜索结果'}
+icon 18: {'content': '东京都'}
+icon 19: {'content': '木吉边防公路海拔'}
+icon 20: {'content': 'Ask Google about this page'}
+icon 21: {'content': 'googlecom'}
+icon 22: {'content': '西安电子科技'}
+icon 23: {'content': 'https:/lwWW. xidian. edu.cn'}
+icon 24: {'content': '西安电子科技大学'}
+icon 25: {'content': '教师主页'}
+icon 26: {'content': '王佳敏。副教授 .曹峰。副教授 .饶志萍。讲师 (高校)'}
+icon 27: {'content': '李小南.教授.热'}
+icon 28: {'content': '张军英'}
+icon 29: {'content': '长期从事计算生物信息学'}
+icon 30: {'content': '分子成像'}
+icon 31: {'content': 'DNA微阵列数据分柝。人工神经'}
+icon 32: {'content': '微电子学院'}
+icon 33: {'content': '西安电子科技大学集成电路学部 (微电子学院) 是国内最早开展微电子'}
+icon 34: {'content': '西电个人主页'}
+icon 35: {'content': '西安电子科技大学个人主页系统采用PHP和MySQL开源技术开发'}
+icon 36: {'content': '9:25:50 AM'}
+icon 37: {'content': '^  中  拼  C'}
+icon 38: {'content': '12/26/2025'}
+icon 39: {'content': 'Icrp'}
+
+Previously Executed Commands:
+1. {"action": "click", "target": "google.com/search?q= 西安电子科技大学&09=西安电子科技大学89s_Icr.."}
+REPLY: 
+ {"action": "click", "target": "高德地图"}

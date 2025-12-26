@@ -1,0 +1,49 @@
+<<<<<<< HEAD
+icon 0: {'type': 'text', 'bbox': [0.41874998807907104, 0.02916666679084301, 0.4507812559604645, 0.04583333432674408], 'interactivity': False, 'content': 'New tab', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.7835937738418579, 0.08194444328546524, 0.819531261920929, 0.09861110895872116], 'interactivity': False, 'content': 'AI Mode', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.010937499813735485, 0.08888889104127884, 0.04140625149011612, 0.10833333432674408], 'interactivity': False, 'content': 'This PC', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.05624999850988388, 0.0902777761220932, 0.0859375, 0.10833333432674408], 'interactivity': False, 'content': 'Reqycle', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.11562500149011612, 0.08888889104127884, 0.14453125, 0.10833333432674408], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.16562500596046448, 0.08888889104127884, 0.19765624403953552, 0.10694444179534912], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'text', 'bbox': [0.42656248807907104, 0.125, 0.4453125, 0.14166666567325592], 'interactivity': False, 'content': 'XDU', 'source': 'box_ocr_content_ocr'}
+icon 7: {'type': 'text', 'bbox': [0.47187501192092896, 0.125, 0.4921875, 0.14166666567325592], 'interactivity': False, 'content': 'PATH', 'source': 'box_ocr_content_ocr'}
+icon 8: {'type': 'text', 'bbox': [0.518359363079071, 0.12083332985639572, 0.553906261920929, 0.14652778208255768], 'interactivity': False, 'content': 'Learning', 'source': 'box_ocr_content_ocr'}
+icon 9: {'type': 'text', 'bbox': [0.5796874761581421, 0.125, 0.6117187738418579, 0.14166666567325592], 'interactivity': False, 'content': 'E-Books', 'source': 'box_ocr_content_ocr'}
+icon 10: {'type': 'text', 'bbox': [0.637499988079071, 0.125, 0.659375011920929, 0.14166666567325592], 'interactivity': False, 'content': 'Code', 'source': 'box_ocr_content_ocr'}
+icon 11: {'type': 'text', 'bbox': [0.6851562261581421, 0.12430555373430252, 0.7074218988418579, 0.14513888955116272], 'interactivity': False, 'content': 'Essay', 'source': 'box_ocr_content_ocr'}
+icon 12: {'type': 'text', 'bbox': [0.734375, 0.125, 0.7554687261581421, 0.14166666567325592], 'interactivity': False, 'content': 'Tools', 'source': 'box_ocr_content_ocr'}
+icon 13: {'type': 'text', 'bbox': [0.782031238079071, 0.125, 0.8070312738418579, 0.14444445073604584], 'interactivity': False, 'content': 'Graph', 'source': 'box_ocr_content_ocr'}
+icon 14: {'type': 'text', 'bbox': [0.922656238079071, 0.125, 0.9765625, 0.14305555820465088], 'interactivity': False, 'content': 'All Bookmarks', 'source': 'box_ocr_content_ocr'}
+icon 15: {'type': 'text', 'bbox': [0.842968761920929, 0.18888889253139496, 0.8687499761581421, 0.20694445073604584], 'interactivity': False, 'content': 'Gmail', 'source': 'box_ocr_content_ocr'}
+icon 16: {'type': 'text', 'bbox': [0.8765624761581421, 0.19027778506278992, 0.9078124761581421, 0.20972222089767456], 'interactivity': False, 'content': 'Images', 'source': 'box_ocr_content_ocr'}
+icon 17: {'type': 'text', 'bbox': [0.51953125, 0.4972222149372101, 0.631640613079071, 0.5243055820465088], 'interactivity': False, 'content': 'Search Google or type', 'source': 'box_ocr_content_ocr'}
+icon 18: {'type': 'text', 'bbox': [0.639843761920929, 0.49861112236976624, 0.6617187261581421, 0.519444465637207], 'interactivity': False, 'content': 'URL', 'source': 'box_ocr_content_ocr'}
+icon 19: {'type': 'text', 'bbox': [0.8125, 0.49861112236976624, 0.856249988079071, 0.5208333134651184], 'interactivity': False, 'content': 'Al Mode', 'source': 'box_ocr_content_ocr'}
+icon 20: {'type': 'text', 'bbox': [0.4390625059604645, 0.6569444537162781, 0.45703125, 0.675000011920929], 'interactivity': False, 'content': 'DDL', 'source': 'box_ocr_content_ocr'}
+icon 21: {'type': 'text', 'bbox': [0.5078125, 0.6548610925674438, 0.541015625, 0.6777777671813965], 'interactivity': False, 'content': 'AcWing', 'source': 'box_ocr_content_ocr'}
+icon 22: {'type': 'text', 'bbox': [0.58203125, 0.6569444537162781, 0.620312511920929, 0.675000011920929], 'interactivity': False, 'content': 'Leetcode', 'source': 'box_ocr_content_ocr'}
+icon 23: {'type': 'text', 'bbox': [0.663281261920929, 0.6569444537162781, 0.692187488079071, 0.675000011920929], 'interactivity': False, 'content': 'Github', 'source': 'box_ocr_content_ocr'}
+icon 24: {'type': 'text', 'bbox': [0.7421875, 0.6569444537162781, 0.7671874761581421, 0.675000011920929], 'interactivity': False, 'content': 'Gmail', 'source': 'box_ocr_content_ocr'}
+icon 25: {'type': 'text', 'bbox': [0.8128906488418579, 0.6569444537162781, 0.8480468988418579, 0.675000011920929], 'interactivity': False, 'content': 'ChatGPT', 'source': 'box_ocr_content_ocr'}
+icon 26: {'type': 'text', 'bbox': [0.8921874761581421, 0.6569444537162781, 0.922656238079071, 0.6763888597488403], 'interactivity': False, 'content': 'Tequila', 'source': 'box_ocr_content_ocr'}
+icon 27: {'type': 'text', 'bbox': [0.651562511920929, 0.793055534362793, 0.7046874761581421, 0.8111110925674438], 'interactivity': False, 'content': 'Add shortcut', 'source': 'box_ocr_content_ocr'}
+icon 28: {'type': 'text', 'bbox': [0.8871093988418579, 0.9145833253860474, 0.96484375, 0.9333333373069763], 'interactivity': False, 'content': 'Customise Chrome', 'source': 'box_ocr_content_ocr'}
+icon 29: {'type': 'text', 'bbox': [0.9398437738418579, 0.9527778029441833, 0.98828125, 0.9694444537162781], 'interactivity': False, 'content': '10:46:57 AM', 'source': 'box_ocr_content_ocr'}
+icon 30: {'type': 'text', 'bbox': [0.825390636920929, 0.956250011920929, 0.889453113079071, 0.9868055582046509], 'interactivity': False, 'content': '@  中  拼', 'source': 'box_ocr_content_ocr'}
+icon 31: {'type': 'text', 'bbox': [0.9437500238418579, 0.9722222089767456, 0.98828125, 0.9888888597488403], 'interactivity': False, 'content': '12/24/2025', 'source': 'box_ocr_content_ocr'}
+icon 32: {'type': 'text', 'bbox': [0.08632812649011612, 0.08819444477558136, 0.09882812201976776, 0.10694444179534912], 'interactivity': False, 'content': 'Bin', 'source': 'box_ocr_content_ocr'}
+icon 33: {'type': 'text', 'bbox': [0.8335937261581421, 0.12291666865348816, 0.850781261920929, 0.14513888955116272], 'interactivity': False, 'content': 'Blog', 'source': 'box_ocr_content_ocr'}
+icon 34: {'type': 'text', 'bbox': [0.6703125238418579, 0.28333333134651184, 0.826171875, 0.4000000059604645], 'interactivity': False, 'content': 'ege', 'source': 'box_ocr_content_ocr'}
+=======
+icon 0: {'type': 'text', 'bbox': [0.01171875, 0.07500000298023224, 0.02890625037252903, 0.09166666865348816], 'interactivity': False, 'content': 'This', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.05624999850988388, 0.07500000298023224, 0.10000000149011612, 0.09444444626569748], 'interactivity': False, 'content': 'Recycle Bin', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.11562500149011612, 0.07500000298023224, 0.14453125, 0.09444444626569748], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.16562500596046448, 0.07361111044883728, 0.19765624403953552, 0.09166666865348816], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.8414062261581421, 0.07500000298023224, 0.8726562261581421, 0.09166666865348816], 'interactivity': False, 'content': 'Lessons', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.893750011920929, 0.07361111044883728, 0.925000011920929, 0.09305555373430252], 'interactivity': False, 'content': 'Projects', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'text', 'bbox': [0.9507812261581421, 0.07500000298023224, 0.971875011920929, 0.09166666865348816], 'interactivity': False, 'content': 'Work', 'source': 'box_ocr_content_ocr'}
+icon 7: {'type': 'text', 'bbox': [0.11406250298023224, 0.09444444626569748, 0.14531250298023224, 0.11249999701976776], 'interactivity': False, 'content': 'Chrome', 'source': 'box_ocr_content_ocr'}
+icon 8: {'type': 'text', 'bbox': [0.9453125, 0.9527778029441833, 0.98828125, 0.9694444537162781], 'interactivity': False, 'content': '2:38:52 PM', 'source': 'box_ocr_content_ocr'}
+icon 9: {'type': 'text', 'bbox': [0.8726562261581421, 0.9638888835906982, 0.890625, 0.980555534362793], 'interactivity': False, 'content': 'ENG', 'source': 'box_ocr_content_ocr'}
+icon 10: {'type': 'text', 'bbox': [0.943359375, 0.9701389074325562, 0.9878906011581421, 0.988194465637207], 'interactivity': False, 'content': '12/17/2025', 'source': 'box_ocr_content_ocr'}
+>>>>>>> 15b5656a971f1a9b5cae4adfb648092a5b0da8c5

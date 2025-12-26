@@ -1,0 +1,49 @@
+<<<<<<< HEAD
+icon 0: {'content': 'New tab'}
+icon 1: {'content': 'AI Mode'}
+icon 2: {'content': 'This PC'}
+icon 3: {'content': 'Reqycle'}
+icon 4: {'content': 'Google'}
+icon 5: {'content': 'TickTick'}
+icon 6: {'content': 'XDU'}
+icon 7: {'content': 'PATH'}
+icon 8: {'content': 'Learning'}
+icon 9: {'content': 'E-Books'}
+icon 10: {'content': 'Code'}
+icon 11: {'content': 'Essay'}
+icon 12: {'content': 'Tools'}
+icon 13: {'content': 'Graph'}
+icon 14: {'content': 'All Bookmarks'}
+icon 15: {'content': 'Gmail'}
+icon 16: {'content': 'Images'}
+icon 17: {'content': 'Search Google or type'}
+icon 18: {'content': 'URL'}
+icon 19: {'content': 'Al Mode'}
+icon 20: {'content': 'DDL'}
+icon 21: {'content': 'AcWing'}
+icon 22: {'content': 'Leetcode'}
+icon 23: {'content': 'Github'}
+icon 24: {'content': 'Gmail'}
+icon 25: {'content': 'ChatGPT'}
+icon 26: {'content': 'Tequila'}
+icon 27: {'content': 'Add shortcut'}
+icon 28: {'content': 'Customise Chrome'}
+icon 29: {'content': '10:46:57 AM'}
+icon 30: {'content': '@  中  拼'}
+icon 31: {'content': '12/24/2025'}
+icon 32: {'content': 'Bin'}
+icon 33: {'content': 'Blog'}
+icon 34: {'content': 'ege'}
+=======
+icon 0: {'content': 'This'}
+icon 1: {'content': 'Recycle Bin'}
+icon 2: {'content': 'Google'}
+icon 3: {'content': 'TickTick'}
+icon 4: {'content': 'Lessons'}
+icon 5: {'content': 'Projects'}
+icon 6: {'content': 'Work'}
+icon 7: {'content': 'Chrome'}
+icon 8: {'content': '2:38:52 PM'}
+icon 9: {'content': 'ENG'}
+icon 10: {'content': '12/17/2025'}
+>>>>>>> 15b5656a971f1a9b5cae4adfb648092a5b0da8c5

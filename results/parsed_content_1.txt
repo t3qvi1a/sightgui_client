@@ -1,0 +1,57 @@
+<<<<<<< HEAD
+icon 0: {'type': 'text', 'bbox': [0.431640625, 0.05069444328546524, 0.55078125, 0.07222222536802292], 'interactivity': False, 'content': '西安电子科技大学 - Google 搜}', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.010937499813735485, 0.06805555522441864, 0.04062499850988388, 0.08611111342906952], 'interactivity': False, 'content': 'This PC', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.05624999850988388, 0.06805555522441864, 0.09921874850988388, 0.08749999850988388], 'interactivity': False, 'content': 'Reqycle Bin', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.11562500149011612, 0.06805555522441864, 0.14453125, 0.08749999850988388], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.16562500596046448, 0.06805555522441864, 0.19765624403953552, 0.08472222089767456], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.514453113079071, 0.10208333283662796, 0.8277343511581421, 0.1284722238779068], 'interactivity': False, 'content': 'google.com/search?q= 西安电子科技大学&09=西安电子科技大学89s_Icr..', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'text', 'bbox': [0.4398437440395355, 0.15000000596046448, 0.4585937559604645, 0.1666666716337204], 'interactivity': False, 'content': 'XDU', 'source': 'box_ocr_content_ocr'}
+icon 7: {'type': 'text', 'bbox': [0.4859375059604645, 0.15000000596046448, 0.5062500238418579, 0.1666666716337204], 'interactivity': False, 'content': 'PATH', 'source': 'box_ocr_content_ocr'}
+icon 8: {'type': 'text', 'bbox': [0.5328124761581421, 0.15000000596046448, 0.56640625, 0.16944444179534912], 'interactivity': False, 'content': 'Learning', 'source': 'box_ocr_content_ocr'}
+icon 9: {'type': 'text', 'bbox': [0.59375, 0.15000000596046448, 0.625, 0.1666666716337204], 'interactivity': False, 'content': 'E-Books', 'source': 'box_ocr_content_ocr'}
+icon 10: {'type': 'text', 'bbox': [0.651562511920929, 0.14861111342906952, 0.672656238079071, 0.1666666716337204], 'interactivity': False, 'content': 'Code', 'source': 'box_ocr_content_ocr'}
+icon 11: {'type': 'text', 'bbox': [0.698437511920929, 0.14861111342906952, 0.721484363079071, 0.16944444179534912], 'interactivity': False, 'content': 'Essay', 'source': 'box_ocr_content_ocr'}
+icon 12: {'type': 'text', 'bbox': [0.7476562261581421, 0.15000000596046448, 0.76953125, 0.1666666716337204], 'interactivity': False, 'content': 'Tools', 'source': 'box_ocr_content_ocr'}
+icon 13: {'type': 'text', 'bbox': [0.7953125238418579, 0.15000000596046448, 0.8203125, 0.16805554926395416], 'interactivity': False, 'content': 'Graph', 'source': 'box_ocr_content_ocr'}
+icon 14: {'type': 'text', 'bbox': [0.84765625, 0.15000000596046448, 0.8656250238418579, 0.16944444179534912], 'interactivity': False, 'content': 'Blog', 'source': 'box_ocr_content_ocr'}
+icon 15: {'type': 'text', 'bbox': [0.9554687738418579, 0.15000000596046448, 1.0, 0.1666666716337204], 'interactivity': False, 'content': 'All Bookmar', 'source': 'box_ocr_content_ocr'}
+icon 16: {'type': 'text', 'bbox': [0.43359375, 0.23055554926395416, 0.524218738079071, 0.25833332538604736], 'interactivity': False, 'content': '西安电子科技大学', 'source': 'box_ocr_content_ocr'}
+icon 17: {'type': 'text', 'bbox': [0.40234375, 0.3152777850627899, 0.4359374940395355, 0.3375000059604645], 'interactivity': False, 'content': 'AI 模式', 'source': 'box_ocr_content_ocr'}
+icon 18: {'type': 'text', 'bbox': [0.44843751192092896, 0.3152777850627899, 0.508593738079071, 0.3375000059604645], 'interactivity': False, 'content': '全部 ^图片', 'source': 'box_ocr_content_ocr'}
+icon 19: {'type': 'text', 'bbox': [0.51953125, 0.3152777850627899, 0.54296875, 0.3375000059604645], 'interactivity': False, 'content': '购物', 'source': 'box_ocr_content_ocr'}
+icon 20: {'type': 'text', 'bbox': [0.5546875, 0.3152777850627899, 0.578125, 0.3375000059604645], 'interactivity': False, 'content': '新闻', 'source': 'box_ocr_content_ocr'}
+icon 21: {'type': 'text', 'bbox': [0.590624988079071, 0.3152777850627899, 0.6499999761581421, 0.3375000059604645], 'interactivity': False, 'content': '视频 ^地图', 'source': 'box_ocr_content_ocr'}
+icon 22: {'type': 'text', 'bbox': [0.6617187261581421, 0.3152777850627899, 0.6929687261581421, 0.3361110985279083], 'interactivity': False, 'content': "更多 '", 'source': 'box_ocr_content_ocr'}
+icon 23: {'type': 'text', 'bbox': [0.710156261920929, 0.3166666626930237, 0.733593761920929, 0.3375000059604645], 'interactivity': False, 'content': '工具', 'source': 'box_ocr_content_ocr'}
+icon 24: {'type': 'text', 'bbox': [0.40117186307907104, 0.4020833373069763, 0.443359375, 0.4243055582046509], 'interactivity': False, 'content': '搜索结果', 'source': 'box_ocr_content_ocr'}
+icon 25: {'type': 'text', 'bbox': [0.44804686307907104, 0.4000000059604645, 0.526562511920929, 0.42569443583488464], 'interactivity': False, 'content': '东京都 .选择区域', 'source': 'box_ocr_content_ocr'}
+icon 26: {'type': 'text', 'bbox': [0.4281249940395355, 0.4611110985279083, 0.5082031488418579, 0.48819443583488464], 'interactivity': False, 'content': '西安电子科技大学', 'source': 'box_ocr_content_ocr'}
+icon 27: {'type': 'text', 'bbox': [0.427734375, 0.48819443583488464, 0.5230468511581421, 0.5062500238418579], 'interactivity': False, 'content': 'https:/lwwW.xidian.edu.cn', 'source': 'box_ocr_content_ocr'}
+icon 28: {'type': 'text', 'bbox': [0.40117186307907104, 0.518750011920929, 0.513671875, 0.5534722208976746], 'interactivity': False, 'content': '西安电子科技大学', 'source': 'box_ocr_content_ocr'}
+icon 29: {'type': 'text', 'bbox': [0.4136718809604645, 0.5923610925674438, 0.46601563692092896, 0.6229166388511658], 'interactivity': False, 'content': '教师主页', 'source': 'box_ocr_content_ocr'}
+icon 30: {'type': 'text', 'bbox': [0.4144531190395355, 0.6229166388511658, 0.6363281011581421, 0.6479166746139526], 'interactivity': False, 'content': '王佳敏。副教授 .曹峰。副教授 .饶志萍。讲师 (高校)', 'source': 'box_ocr_content_ocr'}
+icon 31: {'type': 'text', 'bbox': [0.6468750238418579, 0.625, 0.719531238079071, 0.6472222208976746], 'interactivity': False, 'content': '李小南.教授.热', 'source': 'box_ocr_content_ocr'}
+icon 32: {'type': 'text', 'bbox': [0.4144531190395355, 0.6784722208976746, 0.45429688692092896, 0.7076388597488403], 'interactivity': False, 'content': '张军英', 'source': 'box_ocr_content_ocr'}
+icon 33: {'type': 'text', 'bbox': [0.4144531190395355, 0.7090277671813965, 0.525390625, 0.7340278029441833], 'interactivity': False, 'content': '长期从事计算生物信息学', 'source': 'box_ocr_content_ocr'}
+icon 34: {'type': 'text', 'bbox': [0.5296875238418579, 0.7111111283302307, 0.57421875, 0.7333333492279053], 'interactivity': False, 'content': '分子成像', 'source': 'box_ocr_content_ocr'}
+icon 35: {'type': 'text', 'bbox': [0.578125, 0.7104166746139526, 0.7171875238418579, 0.7333333492279053], 'interactivity': False, 'content': 'DNA微阵列数据分柝。人工神经', 'source': 'box_ocr_content_ocr'}
+icon 36: {'type': 'text', 'bbox': [0.4144531190395355, 0.7645833492279053, 0.47929686307907104, 0.793749988079071], 'interactivity': False, 'content': '微电子学院', 'source': 'box_ocr_content_ocr'}
+icon 37: {'type': 'text', 'bbox': [0.41484373807907104, 0.7944444417953491, 0.716015636920929, 0.8201388716697693], 'interactivity': False, 'content': '西安电子科技大学集成电路学部 (微电子学院) 是国内最早开展微电子', 'source': 'box_ocr_content_ocr'}
+icon 38: {'type': 'text', 'bbox': [0.4144531190395355, 0.8506944179534912, 0.49101561307907104, 0.8812500238418579], 'interactivity': False, 'content': '西电个人主页', 'source': 'box_ocr_content_ocr'}
+icon 39: {'type': 'text', 'bbox': [0.41523438692092896, 0.8812500238418579, 0.690234363079071, 0.90625], 'interactivity': False, 'content': '西安电子科技大学个人主页系统采用PHP和MySQL开源技术开发', 'source': 'box_ocr_content_ocr'}
+icon 40: {'type': 'text', 'bbox': [0.944531261920929, 0.9527778029441833, 0.98828125, 0.9694444537162781], 'interactivity': False, 'content': '9:25:45 AM', 'source': 'box_ocr_content_ocr'}
+icon 41: {'type': 'text', 'bbox': [0.829296886920929, 0.9576388597488403, 0.915234386920929, 0.9854166507720947], 'interactivity': False, 'content': '^  中  拼  C', 'source': 'box_ocr_content_ocr'}
+icon 42: {'type': 'text', 'bbox': [0.9437500238418579, 0.9708333611488342, 0.98828125, 0.9888888597488403], 'interactivity': False, 'content': '12/26/2025', 'source': 'box_ocr_content_ocr'}
+=======
+icon 0: {'type': 'text', 'bbox': [0.01171875, 0.07361111044883728, 0.04062499850988388, 0.09166666865348816], 'interactivity': False, 'content': 'This PC', 'source': 'box_ocr_content_ocr'}
+icon 1: {'type': 'text', 'bbox': [0.05624999850988388, 0.07500000298023224, 0.10000000149011612, 0.09444444626569748], 'interactivity': False, 'content': 'Recycle Bin', 'source': 'box_ocr_content_ocr'}
+icon 2: {'type': 'text', 'bbox': [0.11562500149011612, 0.07500000298023224, 0.14453125, 0.09444444626569748], 'interactivity': False, 'content': 'Google', 'source': 'box_ocr_content_ocr'}
+icon 3: {'type': 'text', 'bbox': [0.16562500596046448, 0.07361111044883728, 0.19765624403953552, 0.09166666865348816], 'interactivity': False, 'content': 'TickTick', 'source': 'box_ocr_content_ocr'}
+icon 4: {'type': 'text', 'bbox': [0.8414062261581421, 0.07500000298023224, 0.8726562261581421, 0.09166666865348816], 'interactivity': False, 'content': 'Lessons', 'source': 'box_ocr_content_ocr'}
+icon 5: {'type': 'text', 'bbox': [0.893750011920929, 0.07361111044883728, 0.925000011920929, 0.09305555373430252], 'interactivity': False, 'content': 'Projects', 'source': 'box_ocr_content_ocr'}
+icon 6: {'type': 'text', 'bbox': [0.9507812261581421, 0.07500000298023224, 0.971875011920929, 0.09166666865348816], 'interactivity': False, 'content': 'Work', 'source': 'box_ocr_content_ocr'}
+icon 7: {'type': 'text', 'bbox': [0.11406250298023224, 0.09444444626569748, 0.14531250298023224, 0.11249999701976776], 'interactivity': False, 'content': 'Chrome', 'source': 'box_ocr_content_ocr'}
+icon 8: {'type': 'text', 'bbox': [0.9453125, 0.9527778029441833, 0.98828125, 0.9694444537162781], 'interactivity': False, 'content': '2:38:28 PM', 'source': 'box_ocr_content_ocr'}
+icon 9: {'type': 'text', 'bbox': [0.8726562261581421, 0.9638888835906982, 0.890625, 0.980555534362793], 'interactivity': False, 'content': 'ENG', 'source': 'box_ocr_content_ocr'}
+icon 10: {'type': 'text', 'bbox': [0.943359375, 0.9701389074325562, 0.9878906011581421, 0.988194465637207], 'interactivity': False, 'content': '12/17/2025', 'source': 'box_ocr_content_ocr'}
+>>>>>>> 15b5656a971f1a9b5cae4adfb648092a5b0da8c5
